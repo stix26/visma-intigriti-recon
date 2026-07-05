@@ -1,0 +1,42 @@
+--- Scanning: https://accountsettings.connect.identity.stagaws.visma.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://admin.stage.vismaonline.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://aiassistant.stage.vismaonline.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://api.workbox.dk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://app.workbox.dk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://authz.workbox.dk ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://connect.identity.stagaws.visma.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://eaccounting.stage.vismaonline.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://eaccountingprinting.stage.vismaonline.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://identity.stage.vismaonline.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://myservices-api.stage.vismaonline.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://myservices.stage.vismaonline.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://oauth.developers.stagaws.visma.com ---
+flag provided but not defined: -max-time
+
+--- Scanning: https://photoservice.stage.vismaonline.com ---
+flag provided but not defined: -max-time
+

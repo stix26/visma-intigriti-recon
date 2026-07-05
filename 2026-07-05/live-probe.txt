@@ -1,0 +1,14 @@
+302 https://accountsettings.connect.identity.stagaws.visma.com
+302 https://admin.stage.vismaonline.com
+200 https://aiassistant.stage.vismaonline.com
+405 https://api.workbox.dk
+302 https://app.workbox.dk
+200 https://authz.workbox.dk
+405 https://connect.identity.stagaws.visma.com
+302 https://eaccounting.stage.vismaonline.com
+530 https://eaccountingprinting.stage.vismaonline.com
+302 https://identity.stage.vismaonline.com
+404 https://myservices-api.stage.vismaonline.com
+200 https://myservices.stage.vismaonline.com
+301 https://oauth.developers.stagaws.visma.com
+403 https://photoservice.stage.vismaonline.com

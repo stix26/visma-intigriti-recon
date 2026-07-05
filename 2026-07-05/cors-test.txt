@@ -1,0 +1,4 @@
+VULNERABLE: https://authz.workbox.dk
+  access-control-allow-origin: *
+VULNERABLE: https://connect.identity.stagaws.visma.com
+  access-control-allow-origin: https://evil.com
